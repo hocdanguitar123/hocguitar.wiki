@@ -1,0 +1,13 @@
+Nhiều người cứ nghĩ rằng những người làm trong lĩnh vực nghệ thuật, âm nhạc hay những người chơi nhạc cụ là người có năng khiếu bẩm sinh. Xin thưa đó là suy nghĩ vô cùng sai lầm. Học guitar thì chẳng cần năng khiếu. Cũng như học bất cứ một môn nhạc cụ hay môn học nào đó. Quan trọng là bạn phải yêu thích và thực sự quyết tâm học. Nếu thế thì dù là loại năng khiếu nào, bạn cũng có thể đánh bại.
+
+Yếu tố nào là quan trọng nhất trong quá trình [học đàn guitar ở hà nội](melodious.edu.vn)?
+
+Nhiều người khi bắt đầu học guitar thường đặt ra câu hỏi yếu tố nào là quan trọng nhất trong suốt quá trình học. Tất nhiên câu trả lời không bao giờ là năng khiếu. Nếu bạn chỉ vì không có năng khiếu mà bỏ qua việc học đàn guitar, bạn có thể là người thiếu hiểu biết nhất thế gian này. Không phủ nhận tầm quan trọng của năng khiếu. Nếu có năng khiếu, bạn có thể tiếp thu bài học một cách dễ dàng và nhanh chóng. Nhưng không có năng khiếu, bạn vẫn có thể học chơi đàn tốt bằng sự chăm chỉ của chính mình. Chăm chỉ và luyện tập là hai yếu tố quan trọng nhất giúp bạn học chơi đàn guitar tốt. Trong quá trình học, có thể có lúc bạn không hiểu chỗ này hoặc không thể chơi tốt chỗ kia, năng khiếu chẳng giúp bạn giải quyết được những vấn đề đó. Nếu bạn cố gắng đọc hiết lý thuyết và luyện tập thật kỹ để từ từ rút kinh nghiệm, chắc chắn vấn đề của bạn sẽ được giải quyết triệt để. Lúc này, sự kiên trì cũng có cơ hội để phát huy tốt nhất. Xác định [học guitar](http://danhdanguitarcoban.blogspot.com/2015/03/de-hoc-guitar-duoc-nhanh-hon.html) là xác định phải thật nỗ lực trong mọi hoàn cảnh. Và đặc biệt, bạn phải hoàn toàn quên đi những ám ảnh về năng khiếu âm nhạc của mình.
+
+Cần thiết phải học lý thuyết.
+
+Lý thuyết và thực hành luôn là hai khái niệm không bao giờ tách rời. Học lý thuyết không không được mà chỉ thực hành không có lý thuyết cũng không xong. Lý thuyết trong quá trình học guitar là những kiến thức về nhạc lý, cách chia phần nhạc, phối và bố trí bố cục bài nhạc. Nắm vững những phần này, bạn mới có thể học tốt đàn guitar được. Đừng bao giờ nghĩ đến việc học đàn guitar mà không cần lý thuyết. Bởi vì chính lý thuyết mới giúp bạn biết thực hành như thế nào và chơi như thế. Làm sao bản thân bạn có thể thực hành được trong khi bạn không biết cắt phần nhạc mình thích như thế nào, không biết cách vào nhịp hay lấy giọng.
+
+Một lần nữa xin được khẳng định học guitar giỏi hay không chẳng liên quan gì đến năng khiếu sẵn có của bạn. Hãy cứ học khi bạn yêu thích và cảm thấy có hứng thú, bạn chắc chắn sẽ tỏa sáng trên con đường âm nhạc của riêng mình.
+
+>>> [Học ukulele](http://melodious.edu.vn/dem-hat-dan-ukulele-co-ban)
